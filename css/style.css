@@ -714,13 +714,13 @@ transition:.3s;
 
 .footer-box ul li a::before{
 content:'›';
-color:#00bcd4;
+color:#2bd409;
 margin-right:8px;
 }
 
 
 .footer-box ul li a:hover{
-color:#00bcd4;
+color:#2bd409;
 padding-left:6px;
 }
 
